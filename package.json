@@ -1,0 +1,9 @@
+{
+  "name": "everyday-stamp",
+  "version": "1.0.0",
+  "description": "当たり前スタンプ - App #33 of 100 Web Apps Challenge",
+  "scripts": {
+    "dev": "npx serve public",
+    "start": "npx serve public"
+  }
+}
